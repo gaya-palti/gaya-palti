@@ -64,7 +64,7 @@ A columnar database engine inspired by Apache Iceberg, from on-disk storage up t
 
 ### Job Application Tracker
 
-**[Repo](https://github.com/gaya-palti/Job-Application-Tracker)** · **[Web app](https://job-application-tracker-533084568852.us-west1.run.app)** · **[Demo](https://drive.google.com/file/d/1cZQp9Ing1kHBz3oL2MAe5wbwxJ1Bodl0/view)**
+**[Repo](https://github.com/gaya-palti/Job-Application-Tracker)** · **[Web app](https://job-application-tracker-gaya.ai.studio/)** · **[Demo](https://drive.google.com/file/d/1cZQp9Ing1kHBz3oL2MAe5wbwxJ1Bodl0/view)**
 
 A job-search tracker with a drag-and-drop Kanban pipeline, an analytics dashboard and a document vault, synced across devices.
 
