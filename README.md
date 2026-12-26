@@ -16,7 +16,7 @@ An analytics platform that tracks AI-generated political content in the 2026 Isr
 
 ### VinyasaVision
 
-**[Web app](https://vinyasa-vision.web.app)** · **[Demo](https://drive.google.com/file/d/18OxEGOqmL5yDJEEwnKP0-h0zsIOkXWOa/view?usp=drive_link)** · **[App Store](https://apps.apple.com/il/app/vinyasa-vision/id6825331899)** 
+**[Web app](https://vinyasa-vision.web.app)** · **[Demo](https://drive.google.com/file/d/1EBXugyw5C89CbaH3uJQyfgxdiBS09m3M/view)** · **[App Store](https://apps.apple.com/il/app/vinyasa-vision/id6825331899)** 
 
 A yoga teacher films her practice, and VinyasaVision turns the video into an editable class plan with an ordered list of poses and their timings, ready to rearrange on her phone and export as a PDF. MediaPipe tracks the teacher's body, a classifier trained on joint angles recognises 146 poses, and Viterbi smoothing turns frame-by-frame guesses into clean pose cards.
 
